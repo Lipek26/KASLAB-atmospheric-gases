@@ -1,9 +1,9 @@
 # Three gases above the Tatra Mountains
 
-**Analysis by Piotr Lipiński · November 2026**  
+**Analysis by Piotr Lipiński · November 2026**
 Python · pandas · Matplotlib · Seaborn
 
-How did carbon dioxide (CO₂), methane (CH₄) and carbon monoxide (CO) change at Kasprowy Wierch, Poland? This project compares 16 quarters across four complete calendar years and adds the January–March 2026 observations. It also tests whether gaps in the hourly measurements change the comparison between the two most recent winters.
+I analysed hourly measurements of carbon dioxide (CO₂), methane (CH₄) and carbon monoxide (CO) at the KASLAB station on Kasprowy Wierch in the Polish Tatra Mountains. I compared quarterly mean concentrations across all 16 quarters from 2022 to 2025. For CO₂ and CH₄, I also compared Q1 2026 with Q1 2025. To check how gaps in the data affected the estimated change, I repeated the comparison using only readings matched by month, day and UTC hour.
 
 > **Why sampling matters.** Using every available reading, methane averaged 10.70 ppb higher in Q1 2026 than a year earlier. Comparing the same 1,803 calendar hours in both winters reduced the difference to 9.57 ppb. The choice of comparison changes the estimated size of the rise.
 
@@ -11,12 +11,12 @@ How did carbon dioxide (CO₂), methane (CH₄) and carbon monoxide (CO) change 
 
 ## 1. Scope and purpose
 
-| Comparison | Period | Gases |
-| --- | --- | --- |
-| Annual means | Four complete years, 2022–2025 | CO₂, CH₄, CO |
-| Quarterly means and coverage | All quarters from Q1 2022 to Q4 2025, plus Q1 2026 | CO₂ and CH₄ for 17 quarters. CO for 16, through Q4 2025. |
-| Seasonal patterns and hourly correlations | January–December 2025 | CO₂, CH₄, CO |
-| Year-on-year differences at matching hours | Q1 2025 and Q1 2026 | CO₂, CH₄ |
+| Comparison                                 | Period                                             | Gases                                                      |
+| ------------------------------------------ | -------------------------------------------------- | ---------------------------------------------------------- |
+| Annual means                               | Four complete years, 2022–2025                    | CO₂, CH₄, CO                                             |
+| Quarterly means and coverage               | All quarters from Q1 2022 to Q4 2025, plus Q1 2026 | CO₂ and CH₄ for 17 quarters. CO for 16, through Q4 2025. |
+| Seasonal patterns and hourly correlations  | January–December 2025                             | CO₂, CH₄, CO                                             |
+| Year-on-year differences at matching hours | Q1 2025 and Q1 2026                                | CO₂, CH₄                                                 |
 
 ## 2. Data preparation
 
@@ -37,9 +37,9 @@ CO₂ reached its lowest monthly mean in August 2025, while CO reached its lowes
 Each of the two most recent first quarters contained 2,160 calendar hours. There were 1,905 accepted CO₂ readings in 2025 and 2,050 in 2026. Methane had the same counts. Requiring a reading at the same month, day and UTC hour in both years left **1,803 pairs for each gas**.
 
 | Q1 2026 minus Q1 2025 | All available hours | Matched hours |
-| --- | ---: | ---: |
-| CO₂ | +3.91 ppm | +3.75 ppm |
-| CH₄ | +10.70 ppb | +9.57 ppb |
+| --------------------- | ------------------: | ------------: |
+| CO₂                  |           +3.91 ppm |     +3.75 ppm |
+| CH₄                  |          +10.70 ppb |     +9.57 ppb |
 
 ## 5. Conclusions
 

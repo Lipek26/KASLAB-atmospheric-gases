@@ -20,7 +20,7 @@ I analysed hourly measurements of carbon dioxide (CO₂), methane (CH₄) and ca
 
 ## 2. Data preparation
 
-Łukasz Chmura and Jarosław Nęcki of AGH University of Krakow contributed the observations. The [original files](data/raw/) include two NetCDF records from European ObsPack v12.1 via the ICOS Carbon Portal and an hourly CO text file from WMO's World Data Centre for Greenhouse Gases. See the [data notes](data/README.md) for publisher links, versions, checksums and use terms.
+I analysed publicly available measurements from the KASLAB station on Kasprowy Wierch. The datasets credit Łukasz Chmura and Jarosław Nęcki of AGH University of Krakow. The [original files](data/raw/) include two NetCDF files for CO₂ and CH₄ from European ObsPack v12.1, available through the ICOS Carbon Portal, and an hourly CO text file from the World Data Centre for Greenhouse Gases (WDCGG). See the [data notes](data/README.md) for publisher links, dataset versions, checksums and terms of use.
 
 The [preparation script](scripts/prepare_data.py) converts the units and aligns the three sources to **37,224 UTC hours** from 1 January 2022 through 31 March 2026. The analysis uses pandas to check the time index and apply the providers' quality flags. Missing values are kept throughout. Annual and quarterly tables show the percentage of calendar hours with an accepted reading for each gas.
 
